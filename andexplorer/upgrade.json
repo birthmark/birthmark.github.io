@@ -1,5 +1,7 @@
 {
-    "versionCode":5,
-    "versionName":"1.4",
-    "info":"播放音频时打开txt，fix标题显示"
+  "versionCode": 6,
+  "versionName": "1.4.1",
+  "info": "① 首页按图片、视频、音乐、文档分类，可按日期浏览，也能在本机、U 盘和共享目录间复制、剪切和粘贴文件。 ② 局域网内可自动发现 SMB 共享设备，下载支持断点续传。用电脑浏览器即可上传、下载文件或新建文件夹。 ③ 新增 VLC 视频播放器，支持连续播放和切换音轨、字幕。视频、音乐和照片均可投到支持 DLNA 的电视。 ④ 音乐支持勾选曲目循环、按文件夹记住歌单、定时播完当前歌曲。新增频谱动效，手动切歌更平滑。 ⑤ 电子书支持章节跳转、全文搜索、书签、夜间模式和字号调节，长文或横竖屏切换后也能恢复阅读位置。",
+  "apkUrl": "https://birthmark.github.io/andexplorer/andexplorer.apk",
+  "sha256": "9a5fffd070bea8cfaf1936cadbade51ae1bf05a6792b9b904813cd81ff01a833"
 }
