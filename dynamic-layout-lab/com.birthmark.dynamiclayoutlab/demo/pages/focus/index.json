@@ -1,0 +1,4 @@
+{
+  "manifest": "{\"application\":\"com.birthmark.dynamiclayoutlab\",\"bytes\":3208,\"channel\":\"demo\",\"format\":1,\"kind\":\"pages\",\"maxCode\":1,\"minCode\":1,\"name\":\"focus\",\"project\":\"dynamic-layout-lab\",\"revision\":2,\"rollout\":100,\"runtime\":2,\"sha256\":\"4c1fa313599afb41a43127e25606abf4932b502a08913ee5108f00bb19d24566\"}",
+  "signature": "MEUCIQDxeXRGpiVOCZWYyblTfYdLSBZxhEySaMj6fbslYPfroAIgfsecHkMNeHr+3aX2QRDD3gspAGKdC9DQfRerTOPyz7I="
+}
