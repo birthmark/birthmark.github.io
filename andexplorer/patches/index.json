@@ -1,0 +1,15 @@
+{
+    "format": 1,
+    "packageName": "com.birthmark.andexplorer",
+    "patches": [
+        {
+            "versionName": "1.4.3",
+            "versionCode": 8,
+            "apkSha256": "65910a92e87e8f781a684b987111853214b8bcc7866a2343c7607a34727d57e1",
+            "revision": 1,
+            "file": "r1/andexplorer-1.4.3-r1.dkp",
+            "bytes": 7900,
+            "sha256": "f07f8404ba6245c52a187bfc464169f63a592f92128fe43a1b3d010383eab701"
+        }
+    ]
+}
