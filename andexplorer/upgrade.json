@@ -1,7 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.4.4",
-  "info": "① 优化 VLC 视频退出流程，减少主线程等待和短暂的加载提示。②「设置 → 检查更新」支持下载应用修复包，重启应用后生效。③ 本版更换签名。使用旧签名的用户请先备份应用数据，卸载旧版后再安装。",
+  "versionCode": 10,
+  "versionName": "1.4.5",
+  "info": "① VLC 播放支持点击英文文本字幕查词，首次使用请按提示更新 VLC 组件。② 视频和音频模式下，双击显示或隐藏播放控制栏。③ 优化「作为音频播放」模式，锁屏后保持音频播放，可一键恢复视频。",
   "apkUrl": "https://birthmark.github.io/andexplorer/andexplorer.apk",
-  "sha256": "c48556924bd09084eb1a7b21c4a441e4bed20eb8913313436e1a6e6a5ca0a70a"
+  "sha256": "4dc533d5729fa8390dab6f32e59484d3eb49fefe1e8fdf686a4400b9b330b571",
+  "vlcVersion": "3.7.5-ae-1bbc7c439769986b"
 }
